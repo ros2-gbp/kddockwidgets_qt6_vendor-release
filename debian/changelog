@@ -1,0 +1,8 @@
+ros-jazzy-kddockwidgets-qt6-vendor (2.5.1-1bookworm) bookworm; urgency=high
+
+  * Initial release.
+  * Contributors: Stefan Fabian
+
+ -- "Stefan Fabian" <fabian@sim.tu-darmstadt.de>  Mon, 30 Nov 2026 00:00:00 -0000
+
+

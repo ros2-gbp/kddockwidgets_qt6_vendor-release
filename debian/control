@@ -1,0 +1,12 @@
+Source: ros-jazzy-kddockwidgets-qt6-vendor
+Section: misc
+Priority: optional
+Maintainer: "Stefan Fabian" <fabian@sim.tu-darmstadt.de>
+Build-Depends: debhelper (>= 9.0.0), libgl1-mesa-dev, libglu1-mesa-dev, qt6-base-dev, qt6-base-private-dev, qt6-declarative-dev, qt6-declarative-private-dev, ros-jazzy-ament-cmake, ros-jazzy-ament-cmake-vendor-package, ros-jazzy-ament-lint-auto <!nocheck>, ros-jazzy-ros-workspace
+Homepage: https://index.ros.org/p/kddockwidgets_qt6_vendor/#jazzy
+Standards-Version: 3.9.2
+
+Package: ros-jazzy-kddockwidgets-qt6-vendor
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-jazzy-ros-workspace
+Description: Vendor package for KDDockWidgets.
